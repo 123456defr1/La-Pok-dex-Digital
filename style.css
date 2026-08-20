@@ -1,0 +1,27 @@
+ /* Estilos generales */
+        body {
+            background-color: lightgray;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Diseño de la tarjeta */
+        .tarjeta-pokemon {
+            background-color: darkred;
+            color: white;
+            width: 300px; /* Error: falta la unidad de medida */
+            margin: 20px;
+
+            /* El borde no funciona y el practicante no sabe por qué */
+            border-width: 2px;
+            border-color: black;
+            border-style: solid;
+
+            /* Falta agregar espacio interior para que el texto no choque */
+            padding: 5px;
+            box-sizing: border-box;
+        }
+
+        .tipo {
+            font-weight: bold;
+            text-align: center; /* Error: valor inválido en CSS */
+        }
